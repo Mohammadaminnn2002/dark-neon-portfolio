@@ -52,7 +52,7 @@ body {
 }
 .nav a:hover {
   color: cyan;
-  text-shadow: 0 0 10px cyan;
+  text-shadow: 0 0 11px cyan;
 }
 .hero {
   height: 100px;
